@@ -1,0 +1,80 @@
+[
+  {
+    "id": "3d6bc237-fcc9-4b5d-84f1-7c614a511c3e",
+    "email": "tech@test.com",
+    "password": "$2b$12$zbRGOXBfnQwC/AfZhFCvHuC.vP73QyRo7Uds24KK266sLsILGfWle",
+    "first_name": "Test",
+    "last_name": "Technician",
+    "role": "medical_technician"
+  },
+  {
+    "id": "34324ff5-8ed1-4477-ab5e-47d78ab6646f",
+    "email": "doctor@test.com",
+    "password": "$2b$10$RwCdwNZdl7GWNXwAv9jdk.XQPMYlCn2C/PG8i6qKBGmRSUydG/s7G",
+    "first_name": "Test",
+    "last_name": "Doctor",
+    "role": "doctor"
+  },
+  {
+    "id": "patient-user-id-1",
+    "email": "patient@test.com",
+    "password": "$2b$10$RwCdwNZdl7GWNXwAv9jdk.XQPMYlCn2C/PG8i6qKBGmRSUydG/s7G",
+    "first_name": "Test",
+    "last_name": "Patient",
+    "role": "patient"
+  },
+  {
+    "id": "f8755c3c-feaa-4fda-957e-3f3f60b24a1b",
+    "email": "nishan@gmail.com",
+    "password": "$2b$12$53Yks1W941ErCf5pd.AAb.46zaez2uBCvwEa4oWiLp1u.clEUE1Ai",
+    "role": "patient",
+    "first_name": "Nishan",
+    "last_name": "Ahmed",
+    "phone": "01644841680"
+  },
+  {
+    "id": "0db543ef-e3f1-4d26-ab25-c6206682b0a6",
+    "email": "ratesh@gmail.com",
+    "password": "$2b$12$X5oF6EvdOloQNcolnT42z.gjgaCTJpdHBXGKIFJXChfIMgjqe9426",
+    "role": "doctor",
+    "first_name": "ratesh",
+    "last_name": "shah",
+    "phone": "01644841680"
+  },
+  {
+    "id": "ff07790f-cc76-4354-b2ca-a34fb7949327",
+    "email": "aunikapagol@gmail.com",
+    "password": "$2b$12$fK3H9MVHNfOAw4S2yCUWZeJf9osXGCSlKmgCpFfqmljP7N7R.Zc2e",
+    "role": "patient",
+    "first_name": "aunika",
+    "last_name": "farzana",
+    "phone": "01874652121"
+  },
+  {
+    "id": "fd46f622-d5ee-47e8-a53e-321692bfec14",
+    "email": "noman@gmail.com",
+    "password": "$2b$12$dIi9exSbRzSCOuJnuU9GueEZXuHWzBdx35sT/I/joS26.DTgHwsoq",
+    "role": "medical_technician",
+    "first_name": "MD",
+    "last_name": "noman",
+    "phone": "01644841680"
+  },
+  {
+    "id": "5b17d399-d61b-4967-aa4f-40ee955b63c6",
+    "email": "yeazuddin66@gmail.com",
+    "password": "$2b$12$IaLexulKmkMlikloAJuDze26RFCDQa7qrrf0vvOsPtY1luDqhDM9i",
+    "role": "medical_technician",
+    "first_name": "jisan",
+    "last_name": "Ahmed",
+    "phone": "01644841680"
+  },
+  {
+    "id": "c491e884-2146-45de-96e4-8a8bb8a3858a",
+    "email": "riazhossain291@gmail.com",
+    "password": "$2b$12$ABKtsnVy4XwC8I3PmaA.qOTHxj5GrWieRF1e9Zk/EM38dsunQobuu",
+    "role": "doctor",
+    "first_name": "Doctor ",
+    "last_name": "vai",
+    "phone": "01874652121"
+  }
+]

@@ -1,0 +1,13 @@
+Flask>=2.0
+Flask-CORS>=3.0.10
+torch>=1.8
+torchvision>=0.9
+transformers>=4.10
+Pillow>=8.0
+sentencepiece>=0.1.90
+tqdm
+python-dotenv
+accelerate>=0.20.0
+safetensors>=0.3.0
+numpy>=1.21.0
+scipy>=1.7.0

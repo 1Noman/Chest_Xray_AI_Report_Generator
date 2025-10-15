@@ -1,0 +1,335 @@
+{"level":"info","message":"Medical AI Backend Server running on port 5000","service":"medical-ai-backend","timestamp":"2025-08-25T17:38:20.041Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-08-25T17:38:20.044Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-08-25T17:38:20.044Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-08-25T17:38:20.045Z"}
+{"level":"info","message":"Processing image upload: image-1756144008044-155369750.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:46:48.047Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:46:48.081Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:46:48 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:46:48.084Z"}
+{"level":"info","message":"Processing image upload: image-1756144012973-367472477.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:46:52.974Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:46:52.982Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:46:52 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:46:52.983Z"}
+{"level":"info","message":"Processing image upload: image-1756144022541-732218118.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:02.542Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:02.551Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:02 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:02.552Z"}
+{"level":"info","message":"Processing image upload: image-1756144023387-122791288.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.389Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.395Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:03 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.396Z"}
+{"level":"info","message":"Processing image upload: image-1756144023660-299294461.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.661Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.668Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:03 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.670Z"}
+{"level":"info","message":"Processing image upload: image-1756144023843-733348478.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.844Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.851Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:03 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:03.852Z"}
+{"level":"info","message":"Processing image upload: image-1756144024013-641228834.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.014Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.021Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:04 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.023Z"}
+{"level":"info","message":"Processing image upload: image-1756144024179-744858578.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.181Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.186Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:04 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.186Z"}
+{"level":"info","message":"Processing image upload: image-1756144024380-114714030.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.381Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.391Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:04 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.392Z"}
+{"level":"info","message":"Processing image upload: image-1756144024547-296325196.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.548Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.555Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:04 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.556Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:04 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:04.755Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:05.123Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:05.333Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:05.523Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:05.700Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:05.923Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:06 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:06.179Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:06 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:06.933Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:07 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:07.133Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:43 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:43.836Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:44 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:44.979Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:45 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:45.140Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:45 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:45.332Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:45 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:45.844Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:46 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:46.019Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:46 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:46.179Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:46 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:46.372Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:17:47:46 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T17:47:46.573Z"}
+{"level":"info","message":"Processing image upload: image-1756144961484-371751671.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:41.485Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:41.491Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:02:41 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:41.492Z"}
+{"level":"info","message":"Processing image upload: image-1756144961993-291214152.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:41.994Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:41.999Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:02:42 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.000Z"}
+{"level":"info","message":"Processing image upload: image-1756144962331-57894243.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.332Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.337Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:02:42 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.338Z"}
+{"level":"info","message":"Processing image upload: image-1756144962514-953494750.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.514Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.519Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:02:42 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.520Z"}
+{"level":"info","message":"Processing image upload: image-1756144962673-305376495.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.674Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.679Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:02:42 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.680Z"}
+{"level":"info","message":"Processing image upload: image-1756144962882-67899665.jpg","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.883Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.887Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:02:42 +0000] \"POST /api/analyze HTTP/1.1\" 400 146 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:02:42.888Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:04:13 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:04:13.103Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:04:13 +0000] \"POST /api/general-chat HTTP/1.1\" 404 106 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:04:13.115Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:04:34 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:04:34.371Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:04:34 +0000] \"POST /api/general-chat HTTP/1.1\" 404 106 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:04:34.372Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:04:50 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:04:50.937Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:04:50 +0000] \"POST /api/general-chat HTTP/1.1\" 404 106 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:04:50.939Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:05:01 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:05:01.033Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:05:01 +0000] \"POST /api/general-chat HTTP/1.1\" 404 106 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:05:01.035Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:05:11 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:05:11.330Z"}
+{"level":"info","message":"::1 - - [25/Aug/2025:18:05:11 +0000] \"POST /api/general-chat HTTP/1.1\" 404 106 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-08-25T18:05:11.332Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-08-25T18:10:14.408Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-08-25T18:10:14.411Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-08-25T18:10:14.412Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-08-25T18:10:14.412Z"}
+2025-09-05 19:32:54 [ERROR]: ❌ Database connection failed:
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:32:54.041Z"}
+2025-09-05 19:32:54 [ERROR]: ❌ Failed to initialize database tables:
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:32:54.057Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-09-05T13:32:54.110Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-09-05T13:32:54.110Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-09-05T13:32:54.110Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-09-05T13:32:54.111Z"}
+{"level":"info","message":"Processing image upload: image-1757079413332-884408163.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:53.335Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:53.350Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:36:53 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:53.354Z"}
+{"level":"info","message":"Processing image upload: image-1757079415162-587727391.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.163Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.167Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:36:55 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.168Z"}
+{"level":"info","message":"Processing image upload: image-1757079415585-834413008.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.586Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.588Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:36:55 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.589Z"}
+{"level":"info","message":"Processing image upload: image-1757079415776-677731029.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.777Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.780Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:36:55 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.781Z"}
+{"level":"info","message":"Processing image upload: image-1757079415945-531718009.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.946Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.949Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:36:55 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:55.951Z"}
+{"level":"info","message":"Processing image upload: image-1757079416128-546931942.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:56.129Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:56.133Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:36:56 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:36:56.133Z"}
+{"level":"info","message":"Processing image upload: image-1757079420568-266922027.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:00.570Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:00.573Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:00 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:00.574Z"}
+{"level":"info","message":"Processing image upload: image-1757079420975-753617410.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:00.976Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:00.979Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:00 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:00.980Z"}
+{"level":"info","message":"Processing image upload: image-1757079421154-587811598.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.155Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.159Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:01 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.161Z"}
+{"level":"info","message":"Processing image upload: image-1757079421464-102160013.jpg","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.465Z"}
+{"level":"error","message":"Image analysis error:","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.468Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:01 +0000] \"POST /api/analyze HTTP/1.1\" 503 152 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.468Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:01 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.634Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:01 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:01.984Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:02 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:02.168Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:02 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:02.353Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:02 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:02.535Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:02 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:02.704Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:03 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:03.095Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:03 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:03.321Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:03 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:03.535Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:03 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:03.904Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:04 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:04.161Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:04 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:04.464Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:05.096Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:05.288Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:05 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:05.464Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:44 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:44.576Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:44 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:44.768Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:44 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:44.928Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:54 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:54.783Z"}
+{"level":"info","message":"General chat request: How does this system work?...","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:54.848Z"}
+{"level":"info","message":"General chat response generated in 1ms","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:54.849Z"}
+{"level":"error","message":"Failed to save chat history:","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:54.853Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:37:54 +0000] \"POST /api/general-chat HTTP/1.1\" 200 800 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:37:54.854Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:38:09 +0000] \"OPTIONS /api/general-chat HTTP/1.1\" 204 0 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:38:09.753Z"}
+{"level":"info","message":"General chat request: what is x-ray?...","service":"medical-ai-backend","timestamp":"2025-09-05T13:38:09.754Z"}
+{"level":"info","message":"General chat response generated in 0ms","service":"medical-ai-backend","timestamp":"2025-09-05T13:38:09.754Z"}
+{"level":"error","message":"Failed to save chat history:","service":"medical-ai-backend","timestamp":"2025-09-05T13:38:09.756Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:38:09 +0000] \"POST /api/general-chat HTTP/1.1\" 200 824 \"http://localhost:3000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:38:09.757Z"}
+{"level":"info","message":"::1 - - [05/Sep/2025:13:49:29 +0000] \"POST /api/analyze HTTP/1.1\" 429 97 \"-\" \"curl/8.12.1\"","service":"medical-ai-backend","timestamp":"2025-09-05T13:49:29.425Z"}
+2025-09-05 19:50:09 [ERROR]: ❌ Database connection failed:
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:50:09.414Z"}
+2025-09-05 19:50:09 [ERROR]: ❌ Failed to initialize database tables:
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:50:09.418Z"}
+2025-09-05 19:50:35 [ERROR]: ❌ Database connection failed:
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:50:35.880Z"}
+2025-09-05 19:50:35 [ERROR]: ❌ Failed to initialize database tables:
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:50:35.884Z"}
+2025-09-05 19:51:14 [ERROR]: ❌ Database connection failed:
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:51:14.953Z"}
+2025-09-05 19:51:14 [ERROR]: ❌ Failed to initialize database tables:
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:51:14.958Z"}
+2025-09-05 19:51:49 [ERROR]: ❌ Database connection failed:
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:51:49.825Z"}
+2025-09-05 19:51:49 [ERROR]: ❌ Failed to initialize database tables:
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-05T13:51:49.829Z"}
+2025-09-07 13:18:44 [INFO]: Database connection established successfully
+2025-09-07 13:18:44 [ERROR]: ❌ Failed to initialize database tables:
+2025-09-07 13:46:33 [INFO]: Database connection established successfully
+2025-09-07 13:46:33 [ERROR]: ❌ Failed to initialize database tables:
+2025-09-07 13:51:04 [INFO]: User created with ID: bd8faa96-9dd5-4e5d-a33c-3e461a0c9246
+2025-09-07 13:51:04 [INFO]: Patient created with ID: 76417c89-da6b-4e40-b0bd-98558e790b43
+2025-09-07 13:51:04 [INFO]: New user registered: adfas@gmail.com (patient)
+2025-09-07 13:52:37 [INFO]: User logged out: adfas@gmail.com
+2025-09-07 13:53:16 [INFO]: User created with ID: 5068d78e-abeb-4634-baca-69f3bc530652
+2025-09-07 13:53:16 [INFO]: New user registered: asmkh@gmail.com (medical_technician)
+2025-09-07 13:55:09 [INFO]: Medical report created with ID: 58b94c2d-151f-4384-8528-34ccae595834
+2025-09-07 13:55:14 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 13:58:42 [INFO]: User created with ID: b7b02131-126e-49bd-b808-dc812acf4dd8
+2025-09-07 13:58:42 [INFO]: New user registered: doctor@gmail.com (doctor)
+2025-09-07 18:41:29 [INFO]: Database connection established successfully
+2025-09-07 18:41:29 [ERROR]: ❌ Failed to initialize database tables:
+2025-09-07 18:42:26 [INFO]: User logged out: doctor@gmail.com
+2025-09-07 18:42:33 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 18:42:53 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 18:44:48 [INFO]: User created with ID: c5fa315c-2849-4240-b9da-30063a679a74
+2025-09-07 18:44:48 [INFO]: Patient created with ID: b2514e3d-8dde-4dad-8c57-84cc272d7bf8
+2025-09-07 18:44:48 [INFO]: New user registered: riazhossain291@gmail.com (patient)
+2025-09-07 18:44:58 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 18:45:05 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 18:46:41 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 18:46:45 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 18:46:58 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 18:47:02 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 18:47:13 [INFO]: Medical report created with ID: 9c3c5d8e-cffe-4df1-ba40-a8fc98e1c924
+2025-09-07 18:47:18 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 18:47:22 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 18:47:32 [INFO]: Payment status updated for report ID: 9c3c5d8e-cffe-4df1-ba40-a8fc98e1c924
+2025-09-07 18:51:02 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 18:51:08 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 18:51:17 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 18:51:20 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 18:54:38 [INFO]: Database connection established successfully
+2025-09-07 18:54:59 [INFO]: Database connection established successfully
+2025-09-07 18:55:29 [INFO]: Database connection established successfully
+2025-09-07 18:55:44 [INFO]: Database connection established successfully
+2025-09-07 18:56:15 [INFO]: Database connection established successfully
+2025-09-07 18:56:23 [INFO]: Database connection established successfully
+2025-09-07 18:56:23 [ERROR]: ❌ Failed to initialize database tables:
+2025-09-07 18:57:44 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 18:57:50 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 18:57:59 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 18:58:03 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 18:58:11 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 18:58:15 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 19:00:42 [INFO]: User created with ID: 1676cdba-d391-495a-a211-a03d214f5b58
+2025-09-07 19:00:42 [INFO]: New user registered: tech@test.com (medical_technician)
+2025-09-07 19:01:09 [INFO]: User created with ID: 699e6660-f924-43dd-bb22-67f145409774
+2025-09-07 19:01:09 [INFO]: Patient created with ID: 400bdb0b-faae-4450-98fa-d19ba344ac01
+2025-09-07 19:01:09 [INFO]: New user registered: patient@test.com (patient)
+2025-09-07 19:01:26 [INFO]: Medical report created with ID: d37bc509-7ea0-4ade-a8a5-564fb9aa69a5
+2025-09-07 19:02:38 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:02:47 [INFO]: User created with ID: 2cae33f2-d7a0-4d93-8d51-03caa69433cf
+2025-09-07 19:02:47 [INFO]: Patient created with ID: 1654c0ab-0be8-402b-bf02-1f19703c3ec2
+2025-09-07 19:02:47 [INFO]: New user registered: patient2@test.com (patient)
+2025-09-07 19:03:06 [INFO]: Medical report created with ID: 3ab676a4-c464-43b1-9bce-ee1c82aeddc5
+2025-09-07 19:07:47 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 19:07:58 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 19:08:04 [INFO]: User logged in: asmkh@gmail.com (medical_technician)
+2025-09-07 19:08:30 [INFO]: User logged out: asmkh@gmail.com
+2025-09-07 19:08:34 [INFO]: User logged in: doctor@gmail.com (doctor)
+2025-09-07 19:08:46 [INFO]: User logged out: doctor@gmail.com
+2025-09-07 19:08:54 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 19:08:59 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 19:09:06 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 19:09:21 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 19:14:55 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:15:11 [INFO]: Medical report created with ID: 956134f4-6f88-455e-a740-4f8ce9157e8c
+2025-09-07 19:16:31 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:17:49 [INFO]: Medical report created with ID: f282faf8-5ceb-4a6c-b346-6be253e8d5a0
+2025-09-07 19:22:12 [INFO]: User logged in: patient@test.com (patient)
+2025-09-07 19:22:23 [INFO]: User logged out: patient@test.com
+2025-09-07 19:22:50 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:23:48 [INFO]: User logged out: tech@test.com
+2025-09-07 19:23:53 [INFO]: User logged in: patient@test.com (patient)
+2025-09-07 19:24:02 [INFO]: User logged out: patient@test.com
+2025-09-07 19:24:05 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:24:18 [INFO]: Medical report created with ID: e8434fa8-493b-4da3-a737-a53186c951e2
+2025-09-07 19:24:23 [INFO]: User logged out: tech@test.com
+2025-09-07 19:24:27 [INFO]: User logged in: patient@test.com (patient)
+2025-09-07 19:24:35 [INFO]: User logged out: patient@test.com
+2025-09-07 19:24:40 [INFO]: User logged in: doctor@gmail.com (doctor)
+2025-09-07 19:24:58 [INFO]: User logged out: doctor@gmail.com
+2025-09-07 19:26:29 [INFO]: User logged in: patient@test.com (patient)
+2025-09-07 19:26:35 [INFO]: User logged out: patient@test.com
+2025-09-07 19:26:38 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:26:58 [INFO]: Medical report created with ID: f98a9820-0759-4023-873a-b2b2087c52a0
+2025-09-07 19:29:26 [INFO]: Medical report created with ID: 9cf5a421-6124-4339-bf18-f9e52e225783
+2025-09-07 19:29:56 [INFO]: User logged out: tech@test.com
+2025-09-07 19:30:03 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 19:30:08 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 19:30:15 [INFO]: User logged in: patient@test.com (patient)
+2025-09-07 19:30:19 [INFO]: User logged out: patient@test.com
+2025-09-07 19:30:25 [INFO]: User logged in: riazhossain291@gmail.com (patient)
+2025-09-07 19:30:33 [INFO]: User logged out: riazhossain291@gmail.com
+2025-09-07 19:30:38 [INFO]: User logged in: tech@test.com (medical_technician)
+2025-09-07 19:30:50 [INFO]: Medical report created with ID: 5b813c26-4671-4703-a505-c6606da438ca
+2025-09-07 19:30:57 [INFO]: User logged out: tech@test.com
+2025-09-07 19:31:05 [INFO]: User logged in: patient@test.com (patient)
+2025-09-07 19:52:06 [WARN]: Database connection failed, continuing without database:
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:06.681Z"}
+2025-09-07 19:52:06 [ERROR]: ❌ Failed to initialize database tables:
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:06.685Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:06.688Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:06.688Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:06.689Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:06.689Z"}
+2025-09-07 19:52:26 [ERROR]: Login error:
+{"level":"info","message":"::1 - - [07/Sep/2025:13:52:26 +0000] \"POST /api/auth/login HTTP/1.1\" 500 43 \"-\" \"curl/8.12.1\"","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:26.826Z"}
+2025-09-07 19:52:39 [ERROR]: Login error:
+{"level":"info","message":"::1 - - [07/Sep/2025:13:52:39 +0000] \"POST /api/auth/login HTTP/1.1\" 500 43 \"-\" \"curl/8.12.1\"","service":"medical-ai-backend","timestamp":"2025-09-07T13:52:39.830Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-07T13:55:51.727Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-07T13:56:24.776Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-07T13:56:45.989Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-07T13:57:08.451Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-26T15:44:14.783Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-26T15:44:14.786Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-09-26T15:44:14.789Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-09-26T15:44:14.789Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-09-26T15:44:14.790Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-09-26T15:44:14.790Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"medical-ai-backend","timestamp":"2025-09-26T15:48:42.210Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-09-26T15:49:03.132Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-09-26T15:49:03.134Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-09-26T15:49:03.136Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-09-26T15:49:03.136Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-09-26T15:49:03.137Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-09-26T15:49:03.137Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-10-07T05:26:36.903Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-10-07T05:26:36.914Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-10-07T05:26:36.917Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-10-07T05:26:36.918Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-10-07T05:26:36.918Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-10-07T05:26:36.918Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-10-07T12:02:55.516Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-10-07T12:02:55.519Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-10-07T12:02:55.521Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-10-07T12:02:55.522Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-10-07T12:02:55.522Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-10-07T12:02:55.522Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-10-07T12:04:36.832Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-10-07T12:04:36.835Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-10-07T12:04:36.838Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-10-07T12:04:36.838Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-10-07T12:04:36.838Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-10-07T12:04:36.838Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-10-07T14:08:50.946Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-10-07T14:08:50.949Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-10-07T14:08:50.952Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-10-07T14:08:50.952Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-10-07T14:08:50.952Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-10-07T14:08:50.952Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-10-07T14:29:10.060Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-10-07T14:29:10.062Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-10-07T14:29:10.065Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-10-07T14:29:10.065Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-10-07T14:29:10.065Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-10-07T14:29:10.066Z"}
+{"level":"info","message":"Database connection established successfully","service":"medical-ai-backend","timestamp":"2025-10-07T14:32:20.001Z"}
+{"level":"info","message":"Database tables initialized successfully","service":"medical-ai-backend","timestamp":"2025-10-07T14:32:20.004Z"}
+{"level":"info","message":"Medical AI Backend Server running on port 5002","service":"medical-ai-backend","timestamp":"2025-10-07T14:32:20.007Z"}
+{"level":"info","message":"Environment: development","service":"medical-ai-backend","timestamp":"2025-10-07T14:32:20.007Z"}
+{"level":"info","message":"Flask URL: http://localhost:5001","service":"medical-ai-backend","timestamp":"2025-10-07T14:32:20.007Z"}
+{"level":"info","message":"Frontend URL: http://localhost:3000","service":"medical-ai-backend","timestamp":"2025-10-07T14:32:20.007Z"}
